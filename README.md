@@ -31,7 +31,7 @@ Explore the interactive dashboard here: [Maven Toys Dashboard](https://public.ta
 - Most streamed BPM ranges  
 - Relationship between valence and streams  
 
-![Audio](./screenshots/audio.png)
+![Audio](./screenshots/audio2.png)
 
 ---
 
