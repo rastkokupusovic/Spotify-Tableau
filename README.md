@@ -10,7 +10,7 @@ The analysis is based on three datasets:
 
 ---
 ## Tableau Public Link
-Explore the interactive dashboard here: [Maven Toys Dashboard](https://public.tableau.com/app/profile/rastko.kupusovic/viz/SPo/MarketIndustryInsights)
+Explore the interactive dashboard here: [Spotify Dashboard](https://public.tableau.com/app/profile/rastko.kupusovic/viz/SPo/MarketIndustryInsights)
 
 
 
